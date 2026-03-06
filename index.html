@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tech Stack Card</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #0d1117;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #c9d1d9;
+    }
+    .stack-card {
+      width: 620px;
+      max-width: 95%;
+      padding: 2.4rem;
+      border-radius: 16px;
+      background: #161b22;
+      border: 1px solid #30363d;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+    }
+    h2 {
+      margin: 0 0 1.6rem;
+      font-size: 1.8rem;
+      color: #58a6ff;
+      text-align: center;
+    }
+    .icons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.4rem;
+      justify-content: center;
+    }
+    .icon-item {
+      text-align: center;
+      transition: transform 0.25s;
+    }
+    .icon-item:hover { transform: translateY(-8px); }
+    .icon-item img {
+      width: 64px;
+      height: 64px;
+      margin-bottom: 0.5rem;
+    }
+    .icon-item span {
+      font-size: 0.9rem;
+      display: block;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+
+<div class="stack-card">
+  <h2>🛠️ Tech Stack</h2>
+  <div class="icons">
+    <div class="icon-item">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS"/>
+      <span>JavaScript</span>
+    </div>
+    <div class="icon-item">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"/>
+      <span>React</span>
+    </div>
+    <div class="icon-item">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node"/>
+      <span>Node.js</span>
+    </div>
+    <div class="icon-item">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"/>
+      <span>Python</span>
+    </div>
+    <div class="icon-item">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind"/>
+      <span>Tailwind</span>
+    </div>
+    <div class="icon-item">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"/>
+      <span>Git</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
